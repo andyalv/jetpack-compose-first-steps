@@ -8,7 +8,6 @@ import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.ArrowBack
-import androidx.compose.material3.Divider
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.Icon
@@ -52,14 +51,13 @@ fun SecondScreen(navController: NavController) {
             )
         }) { innerPadding ->
         SecondBody(
-            navController = navController,
             modifier = Modifier.padding(innerPadding)
         )
     }
 }
 
 @Composable
-fun SecondBody(navController: NavController, modifier: Modifier) {
+fun SecondBody(modifier: Modifier) {
     val textData = listOf(
         "Adopta una alimentación equilibrada" to "Una dieta balanceada es clave para mantener un IMC saludable. Consume una variedad de alimentos frescos y nutritivos, incluyendo frutas, verduras, proteínas magras, granos enteros y grasas saludables. Evita el exceso de calorías vacías y reduce el consumo de alimentos procesados y azúcares añadidos.",
         "Controla las porciones" to "El tamaño de las porciones influye en el consumo total de calorías. Aprende a reconocer las porciones adecuadas y evita los excesos. Utiliza platos más pequeños y presta atención a las señales de saciedad de tu cuerpo.",
